@@ -4,7 +4,7 @@ A responsive, multi-page developer and UI/UX portfolio built with **Next.js (App
 
 ## Live Demo & Repository
 
-- **Live Website:** [Add your Vercel URL here after deploying]
+- **Live Website:** https://ceejay-portfolio-eight.vercel.app
 - **GitHub Repository:** https://github.com/cassandrajoyce342-afk/ceejay-portfolio
 
 ## Features
